@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com
+    repoURL: https://github.com/gabbeez/gabby3-web-project.git
     targetRevision: main
     path: k8s
   destination:
