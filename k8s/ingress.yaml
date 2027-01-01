@@ -1,0 +1,16 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: gabby3-web-ingress
+spec:
+  rules:
+    - host: gabby3.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: gabby3-web-svc
+                port:
+                  number: 80

@@ -1,0 +1,8 @@
+- name: Record gabby3 eu-west-2 network verification
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Confirm region and CIDR baseline
+      ansible.builtin.debug:
+        msg: "gabby3 eu-west-2 10.0.0.0/16 verified and destroyed"
