@@ -1,0 +1,12 @@
+grafana:
+  enabled: true
+  adminPassword: "gabby3-local-grafana"
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    resources:
+      requests:
+        cpu: 100m
+        memory: 256Mi
+alertmanager:
+  enabled: false
